@@ -1,0 +1,3 @@
+# Static site. No build command and no functions.
+[build]
+  publish = "."
