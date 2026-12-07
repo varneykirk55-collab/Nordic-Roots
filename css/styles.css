@@ -650,7 +650,8 @@ a.lesson-row:hover .lesson-name {
   color: var(--muted);
 }
 
-.score h1 {
+.score h1,
+.retry-title {
   font-size: clamp(2rem, 6vw, 2.8rem);
 }
 
@@ -685,8 +686,16 @@ a.lesson-row:hover .lesson-name {
   font-size: 0.92rem;
 }
 
-.footer-inner .btn {
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   width: 100%;
+}
+
+.footer-inner .footer-actions .btn {
+  width: auto;
+  flex: 1 1 9.5rem;
 }
 
 .warning,
@@ -752,8 +761,12 @@ a,
     align-items: center;
   }
 
-  .footer-inner .btn {
+  .footer-inner .footer-actions {
     width: auto;
+  }
+
+  .footer-inner .footer-actions .btn {
+    flex: none;
   }
 }
 

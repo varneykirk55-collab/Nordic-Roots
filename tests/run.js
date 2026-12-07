@@ -3,7 +3,7 @@
 var path = require("path");
 var spawnSync = require("child_process").spawnSync;
 
-var files = ["srs.test.js", "storage.test.js", "match.test.js", "content.test.js"];
+var files = ["srs.test.js", "storage.test.js", "match.test.js", "content.test.js", "router.test.js", "session.test.js"];
 var failed = false;
 
 files.forEach(function (file) {

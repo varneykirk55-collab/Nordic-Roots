@@ -1,6 +1,6 @@
 "use strict";
 
-var CACHE = "nordic-roots-v2";
+var CACHE = "nordic-roots-v3";
 var SHELL = [
   "./index.html",
   "./css/styles.css",
@@ -8,6 +8,9 @@ var SHELL = [
   "./js/storage.js",
   "./js/match.js",
   "./js/audio.js",
+  "./js/router.js",
+  "./js/session.js",
+  "./js/renderer.js",
   "./js/app.js",
   "./data/content.js"
 ];
